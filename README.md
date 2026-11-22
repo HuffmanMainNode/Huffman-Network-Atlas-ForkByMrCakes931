@@ -5,6 +5,19 @@ A federated, evidence-backed map of the Huffman Systems ecosystem, repositories,
 ## Mission
 Make a distributed research ecosystem understandable without pretending that a directory is an authority. The Atlas indexes projects; each repository remains authoritative for its own code, documentation, releases, and security posture.
 
+> **NO GATEKEEPERS. GIVE THEM THE TOOLS.**
+>
+> LoLz / CIPHER supports practical alternatives to platform lock-in: portable data, inspectable tools, open interfaces, reproducible evidence, and independently operated infrastructure. This Atlas is a discovery index—not a central runtime, trust authority, or required service. Anyone should be able to fork the catalogue, operate an independent copy, and continue using the underlying projects without LoLz infrastructure.
+
+## LoLz / CIPHER public portfolio
+- [ELITE Protocol](https://github.com/midnightlolz31337/ELITE-Protocol) — evidence, provenance, and trust contracts.
+- [ELITE Ingestion Core](https://github.com/midnightlolz31337/ELITE-Ingestion-Core) — bounded ingestion, validation, and quarantine.
+- [ELITE Agent Commons](https://github.com/midnightlolz31337/ELITE-Agent-Commons) — curated agent and tool discovery.
+- [Mesh Archivist Engine — LoLz copy](https://github.com/midnightlolz31337/mesh-archivist-engine-LoLz) — local mesh operations and evidence-preserving workflows.
+- [Repository Mesh Blueprint — LoLz copy](https://github.com/midnightlolz31337/repo-mesh-blueprint-LoLz) — federated repository architecture and recovery contracts.
+
+**Status discipline:** repository visibility is not proof of an open-source license, production readiness, security certification, or independent federation. Check each project’s own license, test results, limitations, and release status.
+
 ## Ecosystem accounts
 | Account | Role in this map | Evidence status |
 |---|---|---|
